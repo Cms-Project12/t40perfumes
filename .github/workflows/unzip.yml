@@ -9,11 +9,13 @@ permissions:
 jobs:
   unzip:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Get repository files
+        uses: actions/checkout@v4
 
       - name: Extract ZIP
-        run: unzip -o index.zip -d extracted_files
+        run: unzip -o "index (1) (1).zip" -d extracted_files
 
       - name: Commit extracted files
         run: |
